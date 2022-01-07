@@ -27,3 +27,5 @@ The information and materials collected by you in this application will be store
 a) This application account has security protection function. Please keep your username and password information safe. This application will ensure that your information is not lost, not abused or altered by security measures such as encrypting user passwords. Despite the aforementioned security measures, please also note that there are no “perfect security measures” on the information network.
 b) When using this application web service for online transactions, you will inevitably have to deal with the counterparty or potential transaction pair
 The party discloses its personal information, such as contact information or postal address. Please protect your personal information and provide it to others only when necessary. If you find that your personal information is leaked, especially if the application username and password are leaked, please contact the application customer service immediately so that the application can take corresponding measures.
+
+****app-ads:facebook.com, 420975525826273, DIRECT, c3e20eee3f780d68****
